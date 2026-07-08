@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+            header {
+    background-color: #154A11;
+          color: #FFFFFF;
+          border: 5px solid #007e52;
+          padding: 10px;
+           text-align: center;
+        margin: 0 auto;
+        max-width: 900px;
+        }   
+        main {
+    background-color: #FFFFFF;
+    color: #154A11;
+    .artigo-autor {
+font-weight: bold;
+}
+    }  
+    article {
+display: flex;
+}
+    img {
+         display: block;
+         width: 50%;
+        width: 80px;
+        height: 80px;
+}
+        </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <header>
+      <h1>Meu blog agro</h1>
+      <p>Vou compartilhar conhecimentos sobre fazenda e agricultura</p> 
+        </header>
+            <main>
+                <article>
+      <img src="imagem.agro.png" 
+      alt="PEidosLImp0s">
+
+      <div>
+      <h2>Meu primeiro post</h2>
+      <p class="artigo-autor">Por: Jebalin Arames</p>
+      <p>Boas vindas ao meu primeiro blog! Aqui vou compartilhar curiosidades sobre agricultura e agropecuária</p>
+      <button>❤️<span>0</span></button>
+      <button>👍​<span>0</span></button>
+       </div> 
+       </article>
+
+        <article>
+      <img src="imagem2.agro.jpg" 
+      alt="PEidosSuj0s">
+      
+      <div>
+      <h2>Meu segundo post</h2>
+      <p class="artigo-autor">Por: Jebalin Arames</p>
+      <p>Os preços da arroba do boi gordo têm recuado no mercado paulista devido à alta oferta de animais de confinamento e a um ritmo lento de escoamento interno. Em contrapartida, as cotações da soja registram altas impulsionadas pela variação cambial e pela comercialização ativa</p>
+      <button>❤️<span>0</span></button>
+      <button>👍​<span>0</span></button>
+       </div> 
+       </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+botoes.forEach(function (botao) {
+let curtiu = false;
+botao.addEventListener("click", botaoClicado);
+function botaoClicado() {
+console.log("fui clicado");
+let texto = botao.querySelector("span");
+if (curtiu === false) {
+  texto.textContent++;
+  curtiu = true;
+} else {
+  texto.textContent--;
+  curtiu = false;
+}
+}
+});
+</script>
+</html>
